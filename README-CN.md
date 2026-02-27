@@ -1,11 +1,7 @@
 # openclaw-skill-minimax-tracker
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/QiaoTuCodes/openclaw-skill-minimax-tracker/main/assets/icon.png" alt="Icon" width="200">
-</p>
-
-<p align="center">
-  <strong>🤖 MiniMax API 用量追踪技能 for OpenClaw</strong>
+  <strong>📊 MiniMax API 用量追踪技能 for OpenClaw</strong>
 </p>
 
 <p align="center">
