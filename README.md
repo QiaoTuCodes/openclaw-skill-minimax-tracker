@@ -1,6 +1,10 @@
 # openclaw-skill-minimax-tracker
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/QiaoTuCodes/openclaw-skill-whisper-stt/main/assets/openclaw-skill-logo.png" alt="Logo" width="200">
+</p>
+
+<p align="center">
   <strong>📊 MiniMax API Usage Tracker Skill for OpenClaw</strong>
 </p>
 
