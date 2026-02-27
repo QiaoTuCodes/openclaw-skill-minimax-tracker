@@ -1,7 +1,7 @@
 # openclaw-skill-minimax-tracker
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/QiaoTuCodes/openclaw-skill-whisper-stt/main/assets/openclaw-skill-logo.png" alt="Logo" width="200">
+  <img src="https://raw.githubusercontent.com/QiaoTuCodes/openclaw-skill-whisper-stt/main/assets/openclaw-skill-logo.png" alt="MiniMax Tracker" width="500" style="visibility: visible; max-width: 100%;">
 </p>
 
 <p align="center">
